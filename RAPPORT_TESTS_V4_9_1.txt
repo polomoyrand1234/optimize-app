@@ -1,0 +1,13 @@
+OPTIMIZE V4.9.1 — RAPPORT DE CONTRÔLE
+
+- Syntaxe JavaScript : valide (node --check)
+- Cache GitHub Pages : renouvelé (optimize-v491-audio-fix)
+- Ressources JS/CSS : versionnées en 4.9.1
+- Musique : boucle mélodique synthétique active
+- Familles : Focus, Océan, Feu, Espace, Cyber, Hiver, Nature, Anime, Magie, Sombre
+- Déblocage navigateur : reprise après pointerdown, touche ou interaction tactile
+- Visibilité : pause atténuée lorsque l’onglet est masqué, reprise au retour
+- Réglages existants : conservés dans audio_settings
+- Bouton de test musical : présent
+- Fichiers audio externes : aucun
+- Données personnelles : aucune ajoutée

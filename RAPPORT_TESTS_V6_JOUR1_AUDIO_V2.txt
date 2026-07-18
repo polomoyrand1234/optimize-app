@@ -1,0 +1,20 @@
+OPTIMIZE V6 — JOUR 1 — AUDIO V2
+
+Contrôles statiques effectués :
+[OK] Syntaxe JavaScript validée avec node --check.
+[OK] 10 familles musicales présentes.
+[OK] Progressions d'accords + basse + pulsation intégrées.
+[OK] Fondus d'entrée/sortie intégrés.
+[OK] Sons de clic existants conservés.
+[OK] Test musical depuis Profil conservé.
+[OK] Service Worker versionné.
+[OK] Aucun fichier audio externe lourd ajouté.
+
+Tests manuels à effectuer dans le navigateur :
+1. Activer Son + Ambiance musicale dans Profil.
+2. Cliquer une fois dans la page si le navigateur bloque l'autoplay.
+3. Tester au moins 4 thèmes de familles différentes.
+4. Écouter une ambiance 10 à 20 minutes et vérifier l'absence de fatigue sonore.
+5. Changer de thème pendant la lecture et vérifier le fondu.
+6. Passer dans un autre onglet puis revenir.
+7. Vérifier que les sons de clic fonctionnent toujours.

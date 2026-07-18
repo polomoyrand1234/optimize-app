@@ -1,0 +1,12 @@
+OPTIMIZE V4.8 — RAPPORT DE CONTRÔLE
+
+- Syntaxe JavaScript : valide (node --check).
+- Récompense juillet 2026 présente : oui.
+- Contrôle mensuel : année locale + mois local.
+- Fonction de récupération mensuelle : corrigée.
+- Changement automatique juillet -> août : géré par new Date() à chaque ouverture de page.
+- Origine visible dans rewardCard et cardView : oui.
+- Rôle/prestige/monthlyClaims/unlockedAt persistés : oui.
+- Gacha : objets Admin et mensuels exclus.
+- Animation Splash : deux anneaux centrés, durée 0,38 s.
+- Code source : aucune sauvegarde personnelle intégrée.

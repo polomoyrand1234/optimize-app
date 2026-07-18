@@ -1,0 +1,14 @@
+OPTIMIZE V5.0 — RAPPORT DE CONTRÔLE
+
+- Syntaxe JavaScript : validée avec Node.js.
+- Pages HTML principales : présentes.
+- Feuille de style et scripts : présents.
+- Service Worker : cache V5.0 distinct.
+- Ressources versionnées : 5.0.
+- Manifest PWA et icônes : présents.
+- Moteur musical synthétique : présent.
+- Bouton de test musical : présent.
+- Réglages audio exportables : présents.
+- Compatibilité des sauvegardes antérieures : clé locale conservée.
+- Données personnelles intégrées : aucune.
+- Archive ZIP : test d’intégrité validé.

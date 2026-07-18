@@ -1,0 +1,6 @@
+OPTIMIZE V4.8 — CONTRÔLES
+- Syntaxe JavaScript : à valider par node --check.
+- Pack Admin : thèmes, titres, animations, compagnons et cartes.
+- Anciennes sauvegardes Admin : resynchronisation automatique.
+- Effets : suppression au clic suivant et durée maximale < 1 seconde.
+- Données personnelles : aucune donnée préchargée.

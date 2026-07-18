@@ -1,0 +1,15 @@
+OPTIMIZE V4.6 — Refonte esthétique, événements et prestige
+
+- 12 raretés distinctes et origines séparées.
+- Plus de 80 thèmes, dont éditions mensuelles 2026–2030.
+- Événement différent chaque mois et chaque année.
+- Thèmes pilotant fonds, cartes, boutons, bordures, jauges et décorations.
+- Rôle Administrateur local par code, donnant uniquement les objets Admin.
+- Prestige volontaire au niveau 100.
+- XP accélérée et boosts plafonnés à 70 %.
+- Ondes de clic retravaillées et supprimées au clic suivant/changement rapide.
+- Sauvegardes V4.4/V4.5 conservées.
+
+
+SÉCURITÉ DU RÔLE ADMINISTRATEUR
+Attention : une application 100 % locale ne peut pas rendre un code absolument secret à un utilisateur qui inspecte le code source. Le hash évite toutefois de stocker le code en clair dans l’application.

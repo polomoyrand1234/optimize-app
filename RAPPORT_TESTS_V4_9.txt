@@ -1,0 +1,15 @@
+RAPPORT DE TESTS — OPTIMIZE V4.9
+
+[OK] Syntaxe JavaScript validée avec Node.js.
+[OK] Ancien libellé « Admin Title 1 » absent des fichiers.
+[OK] Vrai nom, rareté et origine affichés sur le profil.
+[OK] Compagnons et cartes équipés affichés.
+[OK] Sélection de 4 succès enregistrée dans la sauvegarde.
+[OK] Avatar enregistré dans la sauvegarde.
+[OK] Réglages audio enregistrés et migrés.
+[OK] Sons synthétiques sans fichiers audio externes.
+[OK] Musiques regroupées par familles de thèmes.
+[OK] Volumes effets/musique indépendants.
+[OK] Service worker versionné V4.9.
+[OK] Taille très inférieure à 150 Mo.
+[OK] Aucune donnée personnelle ajoutée au ZIP.
